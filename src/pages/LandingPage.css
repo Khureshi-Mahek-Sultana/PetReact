@@ -1,0 +1,174 @@
+.landing-page {
+    /* max-width: 1100px; */
+    margin: 1rem auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0 1rem;
+    color: #333;
+}
+
+.hero-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffe6cc;
+    border-radius: 10px;
+    padding: 2rem;
+    gap: 1rem;
+}
+
+.hero-text {
+    flex: 1 1 400px;
+}
+
+.hero-text h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.hero-buttons a {
+    margin-right: 1rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #d97527;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #bb621f;
+}
+
+.btn-secondary {
+    background-color: #555;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #333;
+}
+
+.hero-image img {
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+.pets-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.pet-card {
+    background-color: #fff8e1;
+    width: 240px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.pet-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.pet-info {
+    padding: 0.8rem 1rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.pet-info h4 {
+    margin: 0 0 0.3rem 0;
+}
+
+.pet-info p {
+    margin: 0.1rem 0;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.description {
+    flex-grow: 1;
+    margin-top: 0.5rem;
+    color: #333;
+}
+
+.testimonials-section {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.testimonials-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.testimonial-card {
+    max-width: 280px;
+    background-color: #fffae6;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-photo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0.6rem;
+}
+
+.testimonial-name {
+    margin-top: 0.5rem;
+    font-weight: 700;
+}
+
+.about-us-section {
+    margin-top: 3rem;
+    background-color: #fff8e1;
+    border-radius: 10px;
+    padding: 1.5rem 2rem;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+    .pets-grid {
+        justify-content: center;
+    }
+
+    .pet-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .testimonials-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}

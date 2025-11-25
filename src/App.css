@@ -1,0 +1,424 @@
+/* Consolidated CSS for Lost & Found Pets Website */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1.5rem;
+  background-color: #ffda77;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  height: 50px;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  font-size: 0.9rem;
+  line-height: 50px;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #d97527;
+}
+
+/* Footer */
+.footer {
+  background-color: #f4f4f4;
+  color: #555;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+}
+
+.footer-links {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: #555;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #d97527;
+}
+
+.social-icons a {
+  color: #555;
+  margin: 0 0.5rem;
+  font-size: 1.3rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #d97527;
+}
+
+copyright {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* Landing Page */
+.landing-page {
+  /* max-width: 1100px; */
+  margin: 1rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0 1rem;
+  
+  color: #333;
+  width: 100%;
+}
+
+.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffe6cc;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  gap: 1rem;
+  max-height: 350px;         /* LIMIT HEIGHT */
+  overflow: hidden; 
+}
+
+.hero-text {
+  flex: 1 1 400px;
+}
+
+.hero-text h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-buttons a {
+  margin-right: 1rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #d97527;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #bb621f;
+}
+
+.btn-secondary {
+  background-color: #555;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #333;
+}
+
+.hero-image img {
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+.pets-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.pet-card {
+  background-color: #fff8e1;
+  /* width: 240px; */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.pet-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.pet-info {
+  padding: 0.8rem 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pet-info h4 {
+  margin: 0 0 0.3rem 0;
+}
+
+.pet-info p {
+  margin: 0.1rem 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.description {
+  flex-grow: 1;
+  margin-top: 0.5rem;
+  color: #333;
+}
+
+.testimonials-section {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.testimonials-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.testimonial-card {
+  /* max-width: 280px; */
+  background-color: #fffae6;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.testimonial-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.6rem;
+}
+
+.testimonial-name {
+  margin-top: 0.5rem;
+  font-weight: 700;
+}
+
+.about-us-section {
+  margin-top: 3rem;
+  background-color: #fff8e1;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+/* Add Lost Pet Page & Add Found Pet Page */
+.pet-form {
+  /* max-width: 500px; */
+  margin: 1rem auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pet-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #333;
+}
+
+.pet-form input[type="text"],
+.pet-form input[type="number"],
+.pet-form input[type="date"],
+.pet-form select,
+.pet-form textarea {
+  margin-top: 0.3rem;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.pet-form input[type="file"] {
+  margin-top: 0.3rem;
+}
+
+.pet-form textarea {
+  min-height: 80px;
+}
+
+.btn-submit {
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+  color: white;
+}
+
+.btn-submit:hover {
+  filter: brightness(85%);
+}
+
+/* Add Lost Pet specific submit button */
+.add-lost-pet .btn-submit {
+  background-color: #d97527;
+}
+
+.add-lost-pet .btn-submit:hover {
+  background-color: #bb621f;
+}
+.hamburger {
+  display: none !important;
+}
+
+
+/* Add Found Pet specific submit button */
+.add-found-pet .btn-submit {
+  background-color: #388e3c;
+}
+
+.add-found-pet .btn-submit:hover {
+  background-color: #2e7d32;
+}
+
+@media (max-width: 768px) {
+  /* Hide nav by default */
+  .nav-links {
+    display: none;
+  }
+
+  /* When nav-open is active → show menu */
+  nav.nav-open .nav-links {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffda77;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 200px;
+    padding: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 0 8px;
+    z-index: 11;
+  }
+
+   .hamburger {
+    display: block !important;
+  }
+
+  .nav-links li {
+    margin-bottom: 1rem;
+  }
+
+  .nav-links li:last-child {
+    margin-bottom: 0;
+  }
+
+  .hamburger {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #333;
+    z-index: 12;
+    position: relative;
+  }
+
+  .header {
+    height: 50px;
+    padding: 0.5rem 1rem;
+    position: relative;
+    z-index: 20;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 0.8rem 1rem;
+    max-height: 420px;   /* Adjust as you want */
+  }
+}
+@media (max-width: 1024px) {
+  .hero-section {
+    padding: 1rem;
+    max-height: 350px; 
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-buttons a {
+    padding: 0.6rem 1.2rem;
+  }
+
+  .hero-image img {
+    max-width: 220px;
+  }
+}
+@media (max-width: 760px) {
+  .hero-section {
+    padding: 0.8rem;
+    max-height: 250px; 
+  }
+
+  .hero-text h1 {
+    font-size: 1.4rem;
+  }
+
+  .hero-buttons a {
+    padding: 0.5rem 1rem;
+  }
+
+  .hero-image img {
+    max-width: 150px;
+  }
+}
+
+
